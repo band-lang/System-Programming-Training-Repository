@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+*.obj
+
+# Compiled binaries (no extension, per-project executables)
+hello_asm/hello
+strrev/strrev
+
+# Editor / OS junk
+*.swp
+*~
+.DS_Store
+
+# Debug info
+*.dSYM/
